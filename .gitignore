@@ -1,0 +1,134 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# =========================
+
+# FastAPI
+
+# =========================
+
+*.log
+logs/
+
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+# =========================
+
+# Node / React / Vite
+
+# =========================
+
+node_modules/
+dist/
+.vite/
+
+# npm
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+
+# IDE
+
+# =========================
+
+.vscode/
+.idea/
+.github/
+
+# =========================
+
+# OS
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Docker
+
+# =========================
+
+docker-data/
+docker/
+*.pid
+*.yml
+
+# =========================
+
+# Coverage
+
+# =========================
+
+coverage/
+coverage.xml
+
+# =========================
+
+# Build
+
+# =========================
+
+build/
+out/
+
+# =========================
+
+# Secrets
+
+# =========================
+
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+
+# =========================
+
+# Local databases
+
+# =========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+tmp/
+temp/
+*.tmp
+docs/
+tests/

@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #070b14;
+  --text: #e6edf7;
+  --muted: #94a3b8;
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --input: #0f172a;
+  --pre: #020617;
+  --primary: #38bdf8;
+  --primary-text: #00111d;
+}
+
+:root.light {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --muted: #475569;
+  --card: rgba(255, 255, 255, 0.9);
+  --border: rgba(15, 23, 42, 0.12);
+  --input: #ffffff;
+  --pre: #f1f5f9;
+  --primary: #0284c7;
+  --primary-text: #ffffff;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 48px;
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.28), transparent 38%),
+    var(--bg);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  margin: 0.2rem 0;
+}
+
+.hero p {
+  color: var(--muted);
+}
+
+.eyebrow {
+  display: flex;
+  gap: 0.5rem;
+  color: var(--primary);
+}
+
+.theme-toggle {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+  padding: 18px;
+}
+
+.stats {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.stats div,
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.tools {
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--input);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+button {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin: 6px 6px 6px 0;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--primary);
+  color: var(--primary-text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+pre {
+  white-space: pre-wrap;
+  background: var(--pre);
+  color: var(--text);
+  border-radius: 14px;
+  padding: 12px;
+  max-height: 260px;
+  overflow: auto;
+}
+
+progress {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 28px;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .grid {
+    padding: 12px;
+  }
+
+  .tools {
+    grid-template-columns: 1fr;
+  }
+}

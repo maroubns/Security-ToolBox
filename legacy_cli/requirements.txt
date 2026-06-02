@@ -1,0 +1,9 @@
+# Security Toolbox — Dependencies
+# All tools use Python standard library only.
+# No external packages required for core functionality.
+#
+# Python >= 3.10 is required (uses match/case syntax in 3.10+
+# and X | Y union type hints in 3.10+).
+#
+# Optional: install for enhanced output (not required)
+# colorama>=0.4.6   # Cross-platform ANSI colors on Windows
