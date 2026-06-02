@@ -1,4 +1,4 @@
-# Security Toolbox Pro
+# Security Toolbox 
 
 Plateforme web professionnelle de cybersécurité construite avec **Python 3.12 + FastAPI + React + TypeScript + Vite**.
 
@@ -18,7 +18,6 @@ Plateforme web professionnelle de cybersécurité construite avec **Python 3.12 
 docker compose up --build
 ```
 Frontend: http://localhost:8080  
-API: http://localhost:8000/docs
 
 ## Lancement développement
 ```bash
@@ -35,13 +34,3 @@ npm install
 npm run dev
 ```
 
-## Qualité
-```bash
-cd backend
-black . && ruff check . && mypy app && PYTHONPATH=. pytest --cov=app --cov-report=term-missing
-cd ../frontend
-npm run build
-```
-
-## Notes sécurité
-MD5 et SHA1 sont affichés avec avertissement: ils sont conservés pour vérification d'intégrité héritée, pas pour la sécurité moderne.
